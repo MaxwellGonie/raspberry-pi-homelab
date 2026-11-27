@@ -36,4 +36,4 @@ Joined the Pi, my iPhone and my laptop to a Tailscale tailnet and set the Pi as 
 ![Tailscale connected on my iPhone (account and IPs redacted)](../screenshots/04-tailscale-iphone.png)
 
 ## Issues and fixes
-- **Tailscale console showed no machines after I signed in.** I had signed in on the website, not through the device's own auth link, so the Pi was never registered. Cancelled with `Ctrl+C`, reran `sudo tailscale up --accept-dns=false`, opened the exact link it printed, and approved the device.
+* **Tailscale console showed no machines after I signed in.** I had signed in on the website, not through the device's own auth link, so the Pi was never registered. Cancelled with `Ctrl+C`, reran `sudo tailscale up --accept-dns=false`, opened the exact link it printed, and approved the device.

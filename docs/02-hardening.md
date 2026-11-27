@@ -1,7 +1,7 @@
 # Hardening
 
 ## Overview
-Locked down SSH, put a default-deny firewall in front of the Pi, added brute-force protection, and turned on automatic security updates before installing any services.
+Locked down SSH, put a default deny firewall in front of the Pi, added brute force protection, and turned on automatic security updates before installing any services.
 
 ## Controls
 | Control | Setting |
@@ -10,11 +10,11 @@ Locked down SSH, put a default-deny firewall in front of the Pi, added brute-for
 | Root login | Disabled (`PermitRootLogin no`) |
 | Firewall | UFW, deny incoming, allow outgoing |
 | Allowed inbound | 22/tcp SSH, 53 DNS, 80/tcp and 443/tcp dashboard |
-| Brute-force protection | fail2ban, `sshd` jail |
-| Patching | unattended-upgrades, daily |
+| Brute force protection | fail2ban, `sshd` jail |
+| Patching | Automatic security updates, daily |
 
 ## Steps
-1. Added an SSH hardening drop-in config
+1. Added a separate SSH hardening config file
    ```bash
    sudo nano /etc/ssh/sshd_config.d/hardening.conf
    ```
@@ -50,17 +50,17 @@ Locked down SSH, put a default-deny firewall in front of the Pi, added brute-for
    ```
 
 ## Screenshots
-**SSH hardening confirmed with sshd -T**
+**SSH hardening settings confirmed**
 
-![SSH hardening confirmed with sshd -T](../screenshots/02-sshd-hardening-check.png)
+![SSH hardening settings confirmed](../screenshots/02-sshd-hardening-check.png)
 
-**UFW default-deny rule set**
+**UFW default deny rule set**
 
-![UFW default-deny rule set](../screenshots/02-ufw-status.png)
+![UFW default deny rule set](../screenshots/02-ufw-status.png)
 
 **fail2ban running**
 
 ![fail2ban running](../screenshots/02-fail2ban-status.png)
 
 ## Issues and fixes
-- **`udw: command not found` while adding firewall rules.** Typos (`udw` instead of `ufw`). Reran the commands and verified the final rule set with `ufw status verbose` instead of assuming every rule applied.
+* **`udw: command not found` while adding firewall rules.** Typos (`udw` instead of `ufw`). Reran the commands and verified the final rule set with `ufw status verbose` instead of assuming every rule applied.

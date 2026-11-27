@@ -32,7 +32,17 @@ Installed Pi-hole v6 as a DNS sinkhole: it answers my devices' DNS lookups, retu
 - Skipped the ECS option so part of my IP address isn't passed to upstream servers
 
 ## Screenshots
-_Coming soon_
+**Pi-hole dashboard**
+
+![Pi-hole dashboard](../screenshots/03-pihole-dashboard.png)
+
+**Upstream DNS selection in the installer**
+
+![Upstream DNS selection in the installer](../screenshots/03-pihole-upstream-dns.png)
+
+**Top blocked domains**
+
+![Top blocked domains](../screenshots/03-top-blocked-domains.png)
 
 ## Issues and fixes
 - **Installer warned that a static IP is required.** A static IP matters when clients point at the Pi's LAN address, which could change. I can't set a DHCP reservation without router access, but my clients reach the Pi through its Tailscale IP, which never changes, so I continued on purpose rather than clicking past the warning.

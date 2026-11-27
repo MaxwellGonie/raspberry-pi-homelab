@@ -50,7 +50,17 @@ Locked down SSH, put a default-deny firewall in front of the Pi, added brute-for
    ```
 
 ## Screenshots
-_Coming soon_
+**SSH hardening confirmed with sshd -T**
+
+![SSH hardening confirmed with sshd -T](../screenshots/02-sshd-hardening-check.png)
+
+**UFW default-deny rule set**
+
+![UFW default-deny rule set](../screenshots/02-ufw-status.png)
+
+**fail2ban running**
+
+![fail2ban running](../screenshots/02-fail2ban-status.png)
 
 ## Issues and fixes
 - **`udw: command not found` while adding firewall rules.** Typos (`udw` instead of `ufw`). Reran the commands and verified the final rule set with `ufw status verbose` instead of assuming every rule applied.

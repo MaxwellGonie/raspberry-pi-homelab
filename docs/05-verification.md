@@ -19,7 +19,9 @@ Checked every control and tested filtering end to end from off the home network.
 3. Pi-hole's Query Log showed lookups from the phone's Tailscale IP, with ad domains such as `googleads.g.doubleclick.net` and `static.doubleclick.net` blocked
 
 ## Screenshots
-_Coming soon_
+**Query Log showing ad domains blocked from my phone on cellular (client IPs redacted)**
+
+![Query Log showing ad domains blocked from my phone on cellular (client IPs redacted)](../screenshots/05-query-log-blocked.png)
 
 ## Notes
 - **`mask.icloud.com` shows as blocked.** That's iCloud Private Relay. Pi-hole blocks it by default because Private Relay would otherwise bypass DNS filtering on Apple devices. Expected behavior.

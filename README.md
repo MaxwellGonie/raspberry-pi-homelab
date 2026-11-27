@@ -1,6 +1,8 @@
 # raspberry-pi-homelab
 Hardened Raspberry Pi 5 running Pi-hole as a private DNS filtering server, delivered to my own devices anywhere through a Tailscale (WireGuard) mesh VPN. Built on a shared network with no router access and no impact on other users.
 
+![Pi-hole dashboard](screenshots/03-pihole-dashboard.png)
+
 ## Goal
 Block ads, trackers and known malicious domains on my phone and laptop at home and on the go, while practicing Linux administration, network services and security hardening.
 

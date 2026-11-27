@@ -32,7 +32,13 @@ Flashed Raspberry Pi OS Lite onto the microSD card with everything preconfigured
    ```
 
 ## Screenshots
-_Coming soon_
+**Imager settings summary before writing the card**
+
+![Imager settings summary before writing the card](../screenshots/01-imager-summary.png)
+
+**First login with the SSH key (source IP redacted)**
+
+![First login with the SSH key (source IP redacted)](../screenshots/01-ssh-key-login.png)
 
 ## Issues and fixes
 - **`Could not resolve hostname pihole.local` right after rebooting.** The Pi was still booting the new kernel. Waited, confirmed it was back with `ping pihole.local`, then reconnected. `ipconfig /flushdns` on Windows is the fallback if a stale lookup is cached.
